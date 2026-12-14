@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel | Deepak Singh</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top wrap">
+    <a href="index.html" class="logo">Deepak Singh</a>
+    <nav aria-label="Main" id="menu">
+      <a href="index.html#about">About</a>
+      <a href="index.html#toolkit">Toolkit</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="travel.html" aria-current="page">Travel</a>
+      <a href="games.html">Games</a>
+      <a href="movies.html">Movies</a>
+      <a href="clicks.html">Clicks</a>
+      <a href="index.html#contact">Contact</a>
+      <!-- To add your resume: put resume.pdf next to this file and remove these comment marks.
+      <a href="resume.pdf">Resume</a> -->
+    </nav>
+    <div class="icons">
+      <a href="https://github.com/deepaksingh555" aria-label="GitHub profile"><img src="github_icon.svg" alt=""></a>
+      <button id="theme" type="button" aria-label="Switch between light and dark"><img src="dark-icon.svg" alt=""></button>
+      <button id="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner"><div class="wrap"><h1>Travel</h1><p>Places worth a trip, from an afternoon in Delhi to a long weekend away. Tick the ones you have seen.</p></div></section>
+    <div class="wrap page">
+<div class="filters" role="group" aria-label="Filter"><button type="button" data-filter="all" aria-pressed="true">All places</button><button type="button" data-filter="delhi" aria-pressed="false">In Delhi</button><button type="button" data-filter="away" aria-pressed="false">Weekend trips</button></div>
+<p class="count" aria-live="polite"></p>
+<div class="grid" id="list"></div>
+    </div>
+  </main>
+  <footer class="wrap"><a href="index.html">Back to home</a></footer>
+  <script src="script.js"></script>
+  <script src="travel.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games | Deepak Singh</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top wrap">
+    <a href="index.html" class="logo">Deepak Singh</a>
+    <nav aria-label="Main" id="menu">
+      <a href="index.html#about">About</a>
+      <a href="index.html#toolkit">Toolkit</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="travel.html">Travel</a>
+      <a href="games.html" aria-current="page">Games</a>
+      <a href="movies.html">Movies</a>
+      <a href="clicks.html">Clicks</a>
+      <a href="index.html#contact">Contact</a>
+      <!-- To add your resume: put resume.pdf next to this file and remove these comment marks.
+      <a href="resume.pdf">Resume</a> -->
+    </nav>
+    <div class="icons">
+      <a href="https://github.com/deepaksingh555" aria-label="GitHub profile"><img src="github_icon.svg" alt=""></a>
+      <button id="theme" type="button" aria-label="Switch between light and dark"><img src="dark-icon.svg" alt=""></button>
+      <button id="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner"><div class="wrap"><h1>Games</h1><p>Take a break. Both games run right here in your browser.</p></div></section>
+    <div class="wrap page">
+<div class="games">
+  <section>
+    <h2>Snake</h2>
+    <p id="snake-status" aria-live="polite">Press Start, then steer with the arrow keys, WASD or the buttons.</p>
+    <canvas id="board" width="400" height="400" aria-label="Snake board"></canvas>
+    <p><button type="button" class="btn" id="start">Start</button></p>
+    <div class="pad">
+      <button type="button" data-dir="up" aria-label="Up">&#9650;</button>
+      <button type="button" data-dir="left" aria-label="Left">&#9664;</button>
+      <button type="button" data-dir="down" aria-label="Down">&#9660;</button>
+      <button type="button" data-dir="right" aria-label="Right">&#9654;</button>
+    </div>
+  </section>
+  <section>
+    <h2>Memory match</h2>
+    <p id="memory-status" aria-live="polite"></p>
+    <div id="cards"></div>
+    <p><button type="button" class="btn" id="shuffle">New game</button></p>
+  </section>
+</div>
+    </div>
+  </main>
+  <footer class="wrap"><a href="index.html">Back to home</a></footer>
+  <script src="script.js"></script>
+  <script src="games.js"></script>
+</body>
+</html>
